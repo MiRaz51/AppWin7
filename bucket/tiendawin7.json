@@ -2,14 +2,14 @@
     "name": "Tienda Win7 Verificada",
     "version": "1.0.0",
     "description": "Tienda nativa y gestor de aplicaciones verificadas con SHA-256 para Windows 7 SP1 x64.",
-    "homepage": "https://github.com/USUARIO/REPO",
+    "homepage": "https://github.com/MiRaz51/AppWin7",
     "license": "MIT",
     "category": "Sistema",
     "self_update": true,
     "architecture": {
         "64bit": {
-            "url": "https://github.com/USUARIO/REPO/releases/download/v1.0.0/TiendaWin7.exe",
-            "hash": "21043ea7a7d87d763cbc6255247f2d920309444b7aa5eeb27d17c1c634ca9c90"
+            "url": "https://raw.githubusercontent.com/MiRaz51/AppWin7/main/TiendaWin7.exe",
+            "hash": "0f550cb497be0846894210a3d9df3d7289bbef21e985e7e3229276e5b21a02e9"
         }
     }
 }
