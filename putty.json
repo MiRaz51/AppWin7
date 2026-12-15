@@ -1,0 +1,37 @@
+{
+    "name": "PuTTY",
+    "version": "0.85",
+    "description": "A free implementation of SSH and Telnet, along with an xterm terminal emulator.",
+    "homepage": "https://www.chiark.greenend.org.uk/~sgtatham/putty/",
+    "license": "MIT",
+    "category": "Internet",
+    "architecture": {
+        "64bit": {
+            "url": "https://the.earth.li/~sgtatham/putty/0.85/w64/putty.zip",
+            "hash": "e0b36e5381ecc78dd06a291bab25fb9d95bc991d0d864cf2741a5bde82816668"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "6.0",
+        "checked_pe_files": 4,
+        "audited_at": "2026-12-08"
+    },
+    "shortcuts": [
+        [
+            "putty.exe",
+            "PuTTY"
+        ],
+        [
+            "pageant.exe",
+            "Pageant (PuTTY authentication agent)"
+        ],
+        [
+            "psftp.exe",
+            "PSFTP"
+        ],
+        [
+            "puttygen.exe",
+            "PuTTYgen (PuTTY Key Generator)"
+        ]
+    ]
+}

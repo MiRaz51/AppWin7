@@ -1,0 +1,26 @@
+{
+    "name": "KeePass",
+    "version": "2.62",
+    "description": "Light-weight and easy-to-use password manager",
+    "homepage": "https://keepass.info",
+    "license": "GPL-2.0-or-later",
+    "category": "Utilidades",
+    "architecture": {
+        "64bit": {
+            "url": "https://downloads.sourceforge.net/project/keepass/KeePass%202.x/2.62/KeePass-2.62-Setup.exe",
+            "hash": "84cd9829fc4dbb04320db69d7bc78dbe29a70142c16b474d4acd7463dc45409e"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "6.1",
+        "checked_pe_files": 1,
+        "audited_at": "2026-12-08"
+    },
+    "shortcuts": [
+        [
+            "KeePass.exe",
+            "KeePass"
+        ]
+    ],
+    "silent_args": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP- /ALLUSERS"
+}

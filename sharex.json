@@ -1,0 +1,25 @@
+{
+    "name": "ShareX",
+    "version": "22.5.0",
+    "description": "Screen capture, file sharing and productivity tool.",
+    "homepage": "https://getsharex.com/",
+    "license": "GPL-3.0-only",
+    "category": "Multimedia",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-portable-x64.zip",
+            "hash": "52c398b3fc544c5ee37530f6272f52913aec0ea1dc7666ee50de2ab78bf0df4e"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "6.0",
+        "checked_pe_files": 1,
+        "audited_at": "2026-12-08"
+    },
+    "shortcuts": [
+        [
+            "ShareX.exe",
+            "ShareX"
+        ]
+    ]
+}

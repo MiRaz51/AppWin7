@@ -1,0 +1,30 @@
+{
+    "name": "7-Zip",
+    "version": "26.06",
+    "description": "A multi-format file archiver with high compression ratios.",
+    "homepage": "https://www.7-zip.org",
+    "license": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
+    "category": "Utilidades",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi",
+            "hash": "6dc822569e777d9a3ecd5ffcbc22b55600af87e6c5d9810a64e8566cf5a4af9f"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "5.2",
+        "checked_pe_files": 3,
+        "audited_at": "2026-12-08"
+    },
+    "extract_dir": "Files\\7-Zip",
+    "shortcuts": [
+        [
+            "7zFM.exe",
+            "7-Zip\\7-Zip File Manager"
+        ],
+        [
+            "7-zip.chm",
+            "7-Zip\\7-Zip Help"
+        ]
+    ]
+}

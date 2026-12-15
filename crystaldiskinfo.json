@@ -1,0 +1,25 @@
+{
+    "name": "CrystalDiskInfo",
+    "version": "9.9.5",
+    "description": "A HDD/SSD utility software which supports a part of USB, RAID and NVMe",
+    "homepage": "https://crystalmark.info/en/software/crystaldiskinfo/",
+    "license": "MIT",
+    "category": "Sistema",
+    "architecture": {
+        "64bit": {
+            "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5.zip",
+            "hash": "1a4cb60b54f721acd878046fd248e911718662450ec843c717d2608a7b5ce4d7"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "5.2",
+        "checked_pe_files": 1,
+        "audited_at": "2026-12-08"
+    },
+    "shortcuts": [
+        [
+            "DiskInfo64.exe",
+            "CrystalDiskInfo"
+        ]
+    ]
+}

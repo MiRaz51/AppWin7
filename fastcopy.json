@@ -1,0 +1,30 @@
+{
+    "name": "FastCopy",
+    "version": "5.12.0",
+    "description": "The Fastest copy/backup software.",
+    "homepage": "https://fastcopy.jp/",
+    "license": "Freeware",
+    "category": "Utilidades",
+    "architecture": {
+        "64bit": {
+            "url": "https://fastcopy.jp/archive/FastCopy5.12.0_installer.exe",
+            "hash": "14ccc9d2ebbdfbcbcf0c6e4004773d12bb98de197a572959473a2d9d3b000e3d"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "5.1",
+        "checked_pe_files": 1,
+        "audited_at": "2026-12-08"
+    },
+    "shortcuts": [
+        [
+            "FastCopy.exe",
+            "FastCopy"
+        ],
+        [
+            "doc\\FastCopy.chm",
+            "FastCopy Manual"
+        ]
+    ],
+    "silent_args": "/SILENT /AGREE_LICENSE"
+}

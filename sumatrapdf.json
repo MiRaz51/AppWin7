@@ -1,0 +1,26 @@
+{
+    "name": "SumatraPDF",
+    "version": "3.6.1",
+    "description": "PDF and eBook reader",
+    "homepage": "https://www.sumatrapdfreader.org/free-pdf-reader",
+    "license": "GPL-3.0-only,BSD-2-Clause",
+    "category": "Documentos",
+    "preselected": true,
+    "architecture": {
+        "64bit": {
+            "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64.zip",
+            "hash": "98b33a518d42986856d225064b0cd2d3643ecf78cbf84ab873d26cc51877a544"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "6.0",
+        "checked_pe_files": 1,
+        "audited_at": "2026-12-08"
+    },
+    "shortcuts": [
+        [
+            "SumatraPDF.exe",
+            "SumatraPDF"
+        ]
+    ]
+}

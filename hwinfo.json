@@ -1,0 +1,25 @@
+{
+    "name": "HWiNFO",
+    "version": "8.60-6120",
+    "description": "Comprehensive Hardware Analysis, Monitoring and Reporting for Windows and DOS.",
+    "homepage": "https://www.hwinfo.com",
+    "license": "Freeware",
+    "category": "Sistema",
+    "architecture": {
+        "64bit": {
+            "url": "https://www.sac.sk/download/utildiag/hwi_860.zip",
+            "hash": "0f7726ee30f6b040cc13aa9de5a19619545a00dd7515fc17ebea9f9f2996e83c"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "6.1",
+        "checked_pe_files": 1,
+        "audited_at": "2026-12-08"
+    },
+    "shortcuts": [
+        [
+            "HWiNFO64.exe",
+            "HWiNFO"
+        ]
+    ]
+}

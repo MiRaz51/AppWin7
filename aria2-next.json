@@ -1,0 +1,21 @@
+{
+    "name": "aria2 (Next)",
+    "version": "3.1.4",
+    "description": "Maintained aria2 fork with extensive bug fixes and modernized architecture.",
+    "homepage": "https://github.com/AnInsomniacy/aria2-next",
+    "license": "GPL-2.0-or-later",
+    "category": "Internet",
+    "preselected": true,
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/AnInsomniacy/aria2-next/releases/download/v3.1.4/aria2-next-3.1.4-windows-x86_64.exe#/aria2-next.exe",
+            "hash": "96807543d0e7661caa92b053e4713b74fd97fe02958b1061a49d568bd3209ea2"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "6.0",
+        "checked_pe_files": 1,
+        "audited_at": "2026-12-08",
+        "cli_test": "aria2-next-3.1.4-windows-x86_64.exe --version -> aria2-next version 3.1.4 | descarga OK (945 B)"
+    }
+}

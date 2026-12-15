@@ -1,0 +1,21 @@
+{
+    "name": "ONLYOFFICE Desktop Editors",
+    "version": "10.0.0",
+    "description": "Suite ofimatica gratuita para crear, ver y editar documentos de texto, hojas de calculo y presentaciones.",
+    "homepage": "https://www.onlyoffice.com/apps.aspx",
+    "license": "AGPL-3.0-only",
+    "category": "Documentos",
+    "preselected": true,
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ONLYOFFICE/DesktopEditors/releases/download/v10.0.0/DesktopEditors_x64.exe",
+            "hash": "e9f6df29bb09770cfc14c9ebb9bce881ff7ad9705d76b3faf038831fe248e46b"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "6.0",
+        "checked_pe_files": 22,
+        "audited_at": "2026-12-13"
+    },
+    "silent_args": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP- /ALLUSERS"
+}

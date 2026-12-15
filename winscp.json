@@ -1,0 +1,25 @@
+{
+    "name": "WinSCP",
+    "version": "6.3.7",
+    "description": "Copy files between a local computer and remote servers using FTP, FTPS, SCP, SFTP, WebDAV or S3 file transfer protocols.",
+    "homepage": "https://winscp.net",
+    "license": "GPL-3.0-or-later",
+    "category": "Internet",
+    "architecture": {
+        "64bit": {
+            "url": "https://downloads.sourceforge.net/project/winscp/WinSCP/6.3.7/WinSCP-6.3.7-Portable.zip",
+            "hash": "7949ef7ee25cfe95733d5c92dfae5106f86b69f101684ca638fe76298fb9418c"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "5.0",
+        "checked_pe_files": 1,
+        "audited_at": "2026-12-08"
+    },
+    "shortcuts": [
+        [
+            "WinSCP.exe",
+            "WinSCP"
+        ]
+    ]
+}

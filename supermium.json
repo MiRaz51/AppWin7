@@ -1,0 +1,20 @@
+{
+    "name": "Supermium",
+    "version": "150.7871.289-r350",
+    "description": "Chromium fork for Windows XP/2003 and up",
+    "homepage": "https://win32subsystem.live/supermium/",
+    "license": "BSD-3-Clause",
+    "category": "Internet",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/win32ss/supermium/releases/download/v150-r350/supermium_150_64_setup.exe",
+            "hash": "6cc1dbda23c7e6fcff4639a742ad41a002f000a8ed6bc1a3ce058f123e1bd2c7"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "5.2",
+        "checked_pe_files": 1,
+        "audited_at": "2026-12-13"
+    },
+    "silent_args": "-y --silent --system-level --install_emoji"
+}

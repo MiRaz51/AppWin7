@@ -1,0 +1,20 @@
+{
+    "name": "Sandboxie-Plus",
+    "version": "1.19.1",
+    "description": "An enhanced edition of Sandboxie that provides sandbox-based application isolation on Windows with additional features and a modern interface.",
+    "homepage": "https://sandboxie-plus.com",
+    "license": "Freeware",
+    "category": "Seguridad",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/sandboxie-plus/Sandboxie/releases/download/v1.19.1/Sandboxie-Plus-x64-v1.19.1.exe",
+            "hash": "443b528766f4e6448632fd94afa7df5d9e1c52e13940db79139d4070da3aa384"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "6.1",
+        "checked_pe_files": 1,
+        "audited_at": "2026-12-13"
+    },
+    "silent_args": "/SP- /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /ALLUSERS"
+}

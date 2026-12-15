@@ -1,0 +1,25 @@
+{
+    "name": "MPC-HC",
+    "version": "2.8.6",
+    "description": "An extremely light-weight, open source media player for Windows.",
+    "homepage": "https://github.com/clsid2/mpc-hc",
+    "license": "GPL-3.0-only",
+    "category": "Multimedia",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.6/MPC-HC.2.8.6.x64.zip",
+            "hash": "8a1e8d6904e47f6b4bc4b4e11f6abe031cf930298c6818f43b829435cd880fec"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "6.0",
+        "checked_pe_files": 1,
+        "audited_at": "2026-12-10"
+    },
+    "shortcuts": [
+        [
+            "mpc-hc64.exe",
+            "MPC-HC x64"
+        ]
+    ]
+}

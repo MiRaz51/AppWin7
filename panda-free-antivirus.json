@@ -1,0 +1,21 @@
+{
+    "name": "Panda Dome Free Antivirus",
+    "version": "23.1.0",
+    "description": "Antivirus ligero en la nube para Windows 7 SP1 x64 (instalacion completa desatendida desde el paquete oficial offline).",
+    "homepage": "https://www.pandasecurity.com/es/homeusers/free-antivirus/",
+    "license": "Freeware",
+    "category": "Seguridad",
+    "preselected": true,
+    "architecture": {
+        "64bit": {
+            "url": "https://repository.pandasecurity.com/Panda/FREEAV/193309/FREEAV.exe",
+            "hash": "7a01f9e6ad80d97999e8230ea7b8fcabbdc844d19e0d96e9fc11e5e3fabae0bf"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "5.1",
+        "checked_pe_files": 5,
+        "audited_at": "2026-12-14"
+    },
+    "silent_args": "/quiet"
+}

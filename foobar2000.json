@@ -1,0 +1,25 @@
+{
+    "name": "foobar2000",
+    "version": "2.26.3",
+    "description": "An advanced freeware audio player for the Windows platform.",
+    "homepage": "https://www.foobar2000.org/",
+    "license": "Freeware",
+    "category": "Multimedia",
+    "architecture": {
+        "64bit": {
+            "url": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.3.exe#/dl.7z",
+            "hash": "b8a92891013d3af81ee7b51393e85e963dc099e7e4958f8cf392bfa252425183"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "6.0",
+        "checked_pe_files": 8,
+        "audited_at": "2026-12-08"
+    },
+    "shortcuts": [
+        [
+            "foobar2000.exe",
+            "Foobar2000"
+        ]
+    ]
+}

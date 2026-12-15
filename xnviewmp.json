@@ -1,0 +1,27 @@
+{
+    "name": "XnView MP",
+    "version": "1.12.3",
+    "description": "Visor, organizador y conversor por lotes de imagenes (compilacion oficial Qt5 compatible con Windows 7 x64).",
+    "homepage": "https://www.xnview.com/en/xnview-mp/",
+    "license": "Freeware|Proprietary",
+    "category": "Multimedia",
+    "preselected": true,
+    "architecture": {
+        "64bit": {
+            "url": "https://download.xnview.com/versions/XnView_MP/XnView_MP-1.12.3-win-x64-qt5.zip",
+            "hash": "fd08061d4cc24620e6d5470187d22cdd8aeae8270329dfb274ed58548ce44c35"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "6.0",
+        "checked_pe_files": 29,
+        "audited_at": "2026-12-13"
+    },
+    "extract_dir": "XnViewMP",
+    "shortcuts": [
+        [
+            "xnviewmp.exe",
+            "XnView MP"
+        ]
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "name": "MediaInfo",
+    "version": "26.10",
+    "description": "A convenient unified display of the most relevant technical and tag data for video and audio files.",
+    "homepage": "https://mediaarea.net/en/MediaInfo",
+    "license": "BSD-2-Clause",
+    "category": "Multimedia",
+    "architecture": {
+        "64bit": {
+            "url": "https://mediaarea.net/download/binary/mediainfo/26.10/MediaInfo_CLI_26.10_Windows_x64.zip",
+            "hash": "4cc94bd272903914c04f4f9a9f53a6c94b5ea6c6454cf738d29fa182c41e8a29"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "6.0",
+        "checked_pe_files": 1,
+        "audited_at": "2026-12-08",
+        "cli_test": "MediaInfo.exe --version -> MediaInfo Command line,"
+    }
+}

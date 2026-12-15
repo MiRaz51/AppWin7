@@ -1,0 +1,25 @@
+{
+    "name": "CPU-Z",
+    "version": "3.02.1",
+    "description": "System information software",
+    "homepage": "https://www.cpuid.com/softwares/cpu-z.html",
+    "license": "Freeware",
+    "category": "Sistema",
+    "architecture": {
+        "64bit": {
+            "url": "https://download.cpuid.com/cpu-z/cpu-z_3.02.1-en.zip",
+            "hash": "eed42dab7b8bd8a9b27ab7aedf4ab14d313bd6c9bbeed370b2eb0555b34faf18"
+        }
+    },
+    "win7_audit": {
+        "max_subsystem": "5.2",
+        "checked_pe_files": 1,
+        "audited_at": "2026-12-08"
+    },
+    "shortcuts": [
+        [
+            "cpuz_x64.exe",
+            "CPU-Z"
+        ]
+    ]
+}
