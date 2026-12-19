@@ -5,7 +5,7 @@
     "homepage": "https://dotnet.microsoft.com/download/dotnet-framework/net48",
     "license": "Freeware",
     "category": "Sistema",
-    "preselected": true,
+    "preselected": false,
     "architecture": {
         "64bit": {
             "url": "https://download.microsoft.com/download/f/3/a/f3a6af84-da23-40a5-8d1c-49cc10c8e76f/NDP48-x86-x64-AllOS-ENU.exe",
